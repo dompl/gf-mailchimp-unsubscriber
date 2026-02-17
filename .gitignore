@@ -1,0 +1,26 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Build prompt (development only)
+gf-mailchimp-unsub-prompt.md
+
+# Claude Code
+.claude/
+
+# Node / Composer (if added later)
+node_modules/
+vendor/
+composer.lock
+package-lock.json
+
+# Logs
+*.log
+debug.log

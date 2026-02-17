@@ -1,0 +1,240 @@
+/**
+ * GF MailChimp Unsubscriber — Admin Styles
+ */
+
+.gfmcu-wrap {
+    max-width: 960px;
+}
+
+.gfmcu-wrap .gfmcu-description {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+/* Form blocks */
+.gfmcu-form-block {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    margin-bottom: 24px;
+    padding: 0;
+}
+
+.gfmcu-form-title {
+    font-size: 16px;
+    margin: 0;
+    padding: 14px 18px;
+    background: #f7f7f7;
+    border-bottom: 1px solid #ccd0d4;
+    border-radius: 4px 4px 0 0;
+}
+
+.gfmcu-form-id,
+.gfmcu-field-id {
+    font-weight: normal;
+    color: #888;
+    font-size: 13px;
+}
+
+/* Field blocks */
+.gfmcu-field-block {
+    padding: 14px 18px;
+    border-bottom: 1px solid #eee;
+}
+
+.gfmcu-field-block:last-child {
+    border-bottom: none;
+}
+
+.gfmcu-field-title {
+    font-size: 14px;
+    margin: 0 0 12px 0;
+    color: #23282d;
+}
+
+/* Choice rows */
+.gfmcu-choice-row {
+    background: #fafafa;
+    border: 1px solid #e2e4e7;
+    border-radius: 3px;
+    margin-bottom: 10px;
+    padding: 0;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.gfmcu-choice-row:last-child {
+    margin-bottom: 0;
+}
+
+.gfmcu-choice-row.gfmcu-choice-enabled {
+    border-color: #007cba;
+    box-shadow: 0 0 0 1px #007cba;
+    background: #fff;
+}
+
+/* Choice header */
+.gfmcu-choice-header {
+    padding: 10px 14px;
+}
+
+.gfmcu-enable-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.gfmcu-choice-label {
+    font-weight: 600;
+}
+
+.gfmcu-choice-value {
+    font-size: 12px;
+    color: #888;
+    background: #f0f0f0;
+    padding: 1px 6px;
+    border-radius: 3px;
+}
+
+/* Configuration panel */
+.gfmcu-choice-config {
+    border-top: 1px solid #e2e4e7;
+    padding: 14px 14px 14px 36px;
+    background: #f9fcff;
+}
+
+.gfmcu-config-row {
+    margin-bottom: 12px;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.gfmcu-config-row:last-child {
+    margin-bottom: 0;
+}
+
+.gfmcu-config-row > label {
+    font-weight: 600;
+    font-size: 13px;
+    min-width: 130px;
+    padding-top: 4px;
+    flex-shrink: 0;
+}
+
+.gfmcu-config-row select {
+    max-width: 300px;
+}
+
+/* Lists */
+.gfmcu-lists-wrap {
+    flex: 1;
+}
+
+.gfmcu-list-option {
+    display: block;
+    margin-bottom: 4px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.gfmcu-list-option input[type="checkbox"] {
+    margin-right: 4px;
+}
+
+.gfmcu-specific-lists {
+    margin-top: 6px;
+    padding-left: 4px;
+}
+
+/* Warning */
+.gfmcu-warning {
+    color: #d63638;
+    font-size: 12px;
+    font-style: italic;
+}
+
+/* Save button area */
+.gfmcu-wrap .submit {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Notices */
+#gfmcu-notices .notice {
+    margin: 10px 0;
+}
+
+/* Inline notice alignment */
+.notice.inline {
+    margin: 10px 0;
+}
+
+/* Notification settings block */
+.gfmcu-notify-block {
+    margin-top: 30px;
+}
+
+.gfmcu-notify-inner {
+    padding: 14px 18px;
+}
+
+.gfmcu-notify-inner .gfmcu-description {
+    margin-top: 0;
+}
+
+.gfmcu-notify-inner .gfmcu-config-row input.regular-text {
+    flex: 1;
+    max-width: 500px;
+}
+
+.gfmcu-config-row-stacked {
+    flex-direction: column;
+}
+
+.gfmcu-config-row-stacked textarea {
+    width: 100%;
+    max-width: 600px;
+    font-family: monospace;
+    font-size: 13px;
+}
+
+.gfmcu-config-row-stacked .description {
+    margin-top: 4px;
+}
+
+.gfmcu-section-subtitle {
+    font-size: 14px;
+    margin: 20px 0 6px 0;
+    padding-top: 16px;
+    border-top: 1px solid #e2e4e7;
+}
+
+.gfmcu-wide-input {
+    flex: 1;
+    max-width: 600px !important;
+    width: 100% !important;
+}
+
+.gfmcu-action-desc {
+    font-size: 12px;
+    max-width: 320px;
+    line-height: 1.4;
+}
+
+.gfmcu-inline-desc {
+    margin: 0;
+    align-self: center;
+    font-style: italic;
+    color: #888;
+}
+
+.gfmcu-config-row-stacked .description code {
+    font-size: 12px;
+    background: #f0f0f0;
+    padding: 1px 5px;
+    border-radius: 3px;
+}
